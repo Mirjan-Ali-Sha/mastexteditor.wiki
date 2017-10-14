@@ -1,4 +1,6 @@
 # About The Author
+### 
+![mirjan](/sdcard/bluetooth/Mirjan Ali Sha.png)
 ## 
 Mr. Mirjan Ali Sha
 ### 
