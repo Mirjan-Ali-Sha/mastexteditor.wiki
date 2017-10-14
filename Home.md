@@ -14,3 +14,4 @@
 * It has a dialog box with some special characters.
 * It support many date/time formats etc.
 ** HTML, XHTML, XML, PHP, SQL, VB/VB.NET, C/C++, PYTHON, PASCAL, BASIC, QBASIC, VBA etc..
+[About The Author](http:)
