@@ -1,5 +1,7 @@
 # About The Author
+## 
 Mr. Mirjan Ali Sha
+### 
 Developer of Android, Laptop and Desktop based software 
 ### 
 ### He specially developed 'Database' based softwares and recently he developed some 'Multimedia' softwares.
