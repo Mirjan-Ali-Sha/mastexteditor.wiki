@@ -1,7 +1,7 @@
 # Multi Access Service (MAS) Home Page
 
-**MAS Text Editor**
-_Features_
+## **MAS Text Editor**
+### _Features_
 * View/Read any text file.
 * View/Read any program file**.
 * Edit any text/program files.
